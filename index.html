@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RP2 Education</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">RP2</h1>
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to RP2 Education</h2>
+        <p>Upgrade your skills with industry-level courses</p>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses">
+        <h2>Our Courses</h2>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>Data Science</h3>
+                <p>Learn Python, ML, AI & real-world projects.</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <h3>Data Analytics</h3>
+                <p>Master Excel, SQL, Power BI & visualization.</p>
+                <button>View Details</button>
+            </div>
+
+            <div class="card">
+                <h3>MERN Stack</h3>
+                <p>Become a full-stack developer using MongoDB, React.</p>
+                <button>View Details</button>
+            </div>
+
+        </div>
+    </section>
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+    <df-messenger
+      intent="WELCOME"
+      chat-title="rp2chatbot"
+      agent-id="8841490b-cd73-4c41-bc76-f574d81e7305"
+      language-code="en"
+    ></df-messenger>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 RP2 Education. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
